@@ -1,25 +1,25 @@
 class OuterproductCli < Formula
   desc "The OuterProduct Command Line Interface"
   homepage "https://outerproduct.com"
-  version "0.9.5"
+  version "0.9.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://release.outerproduct.com/v0.9.5/outerproduct-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "ff36f491d789b70ab8f5ca2338caba309a3a4285569b642d919c0391560bd765"
+      url "https://release.outerproduct.com/v0.9.6/outerproduct-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "28a35826016521c067571979c4e1df4b4858b687f8ccabc5041768f38db154f2"
     end
     if Hardware::CPU.intel?
-      url "https://release.outerproduct.com/v0.9.5/outerproduct-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "20d6aac0e30904db2376000744d80a5c9a6072f12565c69904c3b1179c90d0ea"
+      url "https://release.outerproduct.com/v0.9.6/outerproduct-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "c8cf7c4b0cfe4bb956ff5eba9612bc1f94e813a12cbec0920f4804f4e4f874d5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://release.outerproduct.com/v0.9.5/outerproduct-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b4110d42d1e3d0b07c8135fc94090ecf380c58a726335a95c001d72bd4072131"
+      url "https://release.outerproduct.com/v0.9.6/outerproduct-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e00802c46de05389d4e62793cbeddcc1264f8ac6b5f3935f64ff8ee756366369"
     end
     if Hardware::CPU.intel?
-      url "https://release.outerproduct.com/v0.9.5/outerproduct-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "acf8f118b03d775f51ba28c5c42a8e752e573e5a64fe3c737aa956930e5343c9"
+      url "https://release.outerproduct.com/v0.9.6/outerproduct-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "541e6e6dfd55152cc3dd6d06dfdff67f54496fee2f763097e85ef00de9e782af"
     end
   end
   license "LicenseRef-Proprietary"
@@ -28,6 +28,7 @@ class OuterproductCli < Formula
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
     "x86_64-apple-darwin":       {},
+    "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
