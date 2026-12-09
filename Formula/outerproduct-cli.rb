@@ -1,36 +1,36 @@
 class OuterproductCli < Formula
   desc "The OuterProduct Command Line Interface"
   homepage "https://outerproduct.com"
-  version "0.9.7"
+  version "0.9.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://release.outerproduct.com/v0.9.7/outerproduct-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "6cd88acedaf6c92c095811ae992bd0bb8042ba6d0b4529724aaf7fde60d502bc"
+      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "e8001c65ac1d5a19d3a28a61202e5008ae047622e25ac82fbcc6846b7b448837"
     end
     if Hardware::CPU.intel?
-      url "https://release.outerproduct.com/v0.9.7/outerproduct-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "37e526af0a69d9d56b4840e6443e4abc9b0a58e82c979bfeb3d6b6ace3627cb8"
+      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "5f54c660c82bf0336e140cead75bf59437b138c4d1b1e03c9323b63f106b70e1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://release.outerproduct.com/v0.9.7/outerproduct-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b0242e8b6147aab65f825c43c6754a4e2164e0ad1888ffd227eb2888232f0ad1"
+      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7b3d7157955cc63d6d0bad5b1fb3ab5c99a3a0d9f21538388323c826ec91fad8"
     end
     if Hardware::CPU.intel?
-      url "https://release.outerproduct.com/v0.9.7/outerproduct-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0752afb0c4470699651587c85102dd9b433be99fa563cd53b44e954525f61b6e"
+      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dac76268531dc373c9a9c7c4eb39a673d6fcdc3c1e03cdda7ebbda6cdb7b3a46"
     end
   end
   license "LicenseRef-Proprietary"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
+    "aarch64-apple-darwin": {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-pc-windows-gnu":     {},
-    "x86_64-unknown-linux-gnu":  {},
-  }.freeze
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
