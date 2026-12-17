@@ -1,25 +1,25 @@
 class OuterproductCli < Formula
   desc "The OuterProduct Command Line Interface"
   homepage "https://outerproduct.com"
-  version "0.9.8"
+  version "0.9.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "e8001c65ac1d5a19d3a28a61202e5008ae047622e25ac82fbcc6846b7b448837"
+      url "https://release.outerproduct.com/v0.9.9/outerproduct-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "e52fb8d39590869d3d25fa0ef7c0b8c4382044e5fcc26f84360a4f40e7e4e1d1"
     end
     if Hardware::CPU.intel?
-      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "5f54c660c82bf0336e140cead75bf59437b138c4d1b1e03c9323b63f106b70e1"
+      url "https://release.outerproduct.com/v0.9.9/outerproduct-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "96fd36e0e3d799b408a20db7a8ec859fb8d73c2ea05966bab5ea16b304a683c1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7b3d7157955cc63d6d0bad5b1fb3ab5c99a3a0d9f21538388323c826ec91fad8"
+      url "https://release.outerproduct.com/v0.9.9/outerproduct-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3eb073b7aa963efc46526d532cdc1365cd72bf3f39dd61563d3d45b24688458b"
     end
     if Hardware::CPU.intel?
-      url "https://release.outerproduct.com/v0.9.8/outerproduct-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dac76268531dc373c9a9c7c4eb39a673d6fcdc3c1e03cdda7ebbda6cdb7b3a46"
+      url "https://release.outerproduct.com/v0.9.9/outerproduct-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "402adf88671e6a628e3299c6c0e58a8c2baa0699557a7ce99daa6ef4352f7a40"
     end
   end
   license "LicenseRef-Proprietary"
